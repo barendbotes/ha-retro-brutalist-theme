@@ -1,0 +1,198 @@
+# Retro Brutalist — Industrial Control Panel Theme for Home Assistant
+# Supports both Light Mode (Drafting Putty & Signal Cobalt) and
+# Dark Mode (Oscilloscope Slate & Amber Phosphor).
+
+Retro Brutalist:
+  # ── Typography ──────────────────────────────────────────────────────────────
+  primary-font-family: "'Space Grotesk', 'Bahnschrift', 'DIN Alternate', 'Helvetica Neue', Arial, sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+  paper-font-common-code_-_font-family: "'IBM Plex Mono', 'Cascadia Mono', 'Consolas', ui-monospace, monospace"
+  paper-font-body1_-_font-family: "var(--primary-font-family)"
+  paper-font-subhead_-_font-family: "var(--primary-font-family)"
+  paper-font-headline_-_font-family: "var(--primary-font-family)"
+  paper-font-caption_-_font-family: "var(--paper-font-common-code_-_font-family)"
+  paper-font-title_-_font-family: "var(--primary-font-family)"
+  ha-card-header-font-family: "var(--primary-font-family)"
+  ha-card-header-font-size: "18px"
+  ha-heading-card-title-font-size: "15px"
+  ha-heading-card-title-font-weight: "700"
+
+  # ── Brutalist Geometry (Zero Radius, Hard Borders, Crisp Offset Shadows) ───
+  ha-card-border-radius: "0px"
+  ha-card-border-width: "2px"
+  ha-dialog-border-radius: "0px"
+  ha-button-border-radius: "0px"
+  ha-border-radius-sm: "0px"
+  ha-border-radius-md: "0px"
+  ha-border-radius-lg: "0px"
+  ha-border-radius-xl: "0px"
+  ha-border-radius-2xl: "0px"
+  ha-border-radius-pill: "0px"
+  mdc-shape-small: "0px"
+  mdc-shape-medium: "0px"
+  mdc-shape-large: "0px"
+  control-border-radius: "0px"
+  control-select-menu-border-radius: "0px"
+  tile-border-radius: "0px"
+  slider-border-radius: "0px"
+
+  # ── Shared Semantic & Chart Palette ────────────────────────────────────────
+  accent-color: "#FF4F00"
+  error-color: "#D9261C"
+  warning-color: "#E88B00"
+  success-color: "#007A3D"
+  info-color: "#0047AB"
+
+  # Energy & History Graph Palette (Technical Instrument Ink)
+  graph-color-1: "#0047AB"
+  graph-color-2: "#FF4F00"
+  graph-color-3: "#007A3D"
+  graph-color-4: "#C98A00"
+  graph-color-5: "#7A28CB"
+  graph-color-6: "#4A5568"
+  energy-grid-consumption-color: "#0047AB"
+  energy-grid-return-color: "#007A3D"
+  energy-solar-color: "#FF9E00"
+  energy-battery-out-color: "#FF4F00"
+  energy-battery-in-color: "#00A6A6"
+  energy-gas-color: "#8B5E3C"
+
+  # State Colors
+  state-active-color: "#FF4F00"
+  state-icon-active-color: "#FF4F00"
+  state-switch-on-color: "#FF4F00"
+  state-light-active-color: "#FFB000"
+  state-binary_sensor-active-color: "#FF4F00"
+  state-binary_sensor-battery-on-color: "#D9261C"
+  state-sensor-battery-high-color: "#007A3D"
+  state-sensor-battery-medium-color: "#E88B00"
+  state-sensor-battery-low-color: "#D9261C"
+  state-unavailable-color: "#8A877D"
+
+  # ── Light & Dark Mode Tokens ───────────────────────────────────────────────
+  modes:
+    light:
+      # Drafting Putty & Signal Cobalt
+      primary-color: "#0047AB"
+      dark-primary-color: "#003078"
+      light-primary-color: "#336FC2"
+      text-primary-color: "#F4F2EC"
+
+      primary-background-color: "#E6E2D6"
+      secondary-background-color: "#DDD8C8"
+      lovelace-background: "#E6E2D6"
+      card-background-color: "#F4F2EC"
+      ha-card-background: "#F4F2EC"
+      dialog-backdrop-filter: "none"
+      mdc-theme-surface: "#F4F2EC"
+
+      primary-text-color: "#141413"
+      secondary-text-color: "#4A4842"
+      disabled-text-color: "#8E8A7E"
+      ha-card-header-color: "#141413"
+      ha-heading-card-title-color: "#141413"
+
+      # Hard 2px Ink Borders & Crisp 4px Offset Shadow
+      ha-card-border-color: "#141413"
+      ha-card-box-shadow: "4px 4px 0px 0px #141413"
+      divider-color: "#141413"
+      outline-color: "#141413"
+      outline-hover-color: "#0047AB"
+
+      # Top App Header & Sidebar
+      app-header-background-color: "#141413"
+      app-header-text-color: "#F4F2EC"
+      app-header-border-bottom: "3px solid #FF4F00"
+      sidebar-background-color: "#DDD8C8"
+      sidebar-text-color: "#141413"
+      sidebar-icon-color: "#141413"
+      sidebar-selected-background-color: "#141413"
+      sidebar-selected-text-color: "#F4F2EC"
+      sidebar-selected-icon-color: "#FF4F00"
+
+      # Controls, Inputs & Switches
+      input-fill-color: "#FFFFFF"
+      input-ink-color: "#141413"
+      input-label-ink-color: "#4A4842"
+      input-idle-line-color: "#141413"
+      input-hover-line-color: "#0047AB"
+      input-outlined-idle-border-color: "#141413"
+      input-outlined-hover-border-color: "#0047AB"
+      switch-checked-button-color: "#141413"
+      switch-checked-track-color: "#FF4F00"
+      switch-unchecked-button-color: "#141413"
+      switch-unchecked-track-color: "#C4BEB0"
+      state-icon-color: "#141413"
+      table-row-background-color: "#F4F2EC"
+      table-row-alternative-background-color: "#EAE6DA"
+      data-table-background-color: "#F4F2EC"
+      code-editor-background-color: "#EAE6DA"
+
+    dark:
+      # Oscilloscope Slate & Amber Phosphor
+      primary-color: "#FFB000"
+      dark-primary-color: "#CC8C00"
+      light-primary-color: "#FFC94D"
+      text-primary-color: "#141619"
+
+      primary-background-color: "#181B1E"
+      secondary-background-color: "#202429"
+      lovelace-background: "#181B1E"
+      card-background-color: "#23282D"
+      ha-card-background: "#23282D"
+      dialog-backdrop-filter: "none"
+      mdc-theme-surface: "#23282D"
+
+      primary-text-color: "#F2EFE9"
+      secondary-text-color: "#A6ABB2"
+      disabled-text-color: "#636972"
+      ha-card-header-color: "#FFB000"
+      ha-heading-card-title-color: "#F2EFE9"
+
+      # Crisp Steel Panel Borders & Hard Pitch-Black Offset Shadow
+      ha-card-border-color: "#525A64"
+      ha-card-box-shadow: "4px 4px 0px 0px #0A0C0E"
+      divider-color: "#3F464E"
+      outline-color: "#525A64"
+      outline-hover-color: "#FFB000"
+
+      # Top App Header & Sidebar
+      app-header-background-color: "#111316"
+      app-header-text-color: "#F2EFE9"
+      app-header-border-bottom: "3px solid #FFB000"
+      sidebar-background-color: "#14171A"
+      sidebar-text-color: "#E4E1DA"
+      sidebar-icon-color: "#A6ABB2"
+      sidebar-selected-background-color: "#FFB000"
+      sidebar-selected-text-color: "#111316"
+      sidebar-selected-icon-color: "#111316"
+
+      # Controls, Inputs & Switches
+      input-fill-color: "#181B1E"
+      input-ink-color: "#F2EFE9"
+      input-label-ink-color: "#A6ABB2"
+      input-idle-line-color: "#525A64"
+      input-hover-line-color: "#FFB000"
+      input-outlined-idle-border-color: "#525A64"
+      input-outlined-hover-border-color: "#FFB000"
+      switch-checked-button-color: "#111316"
+      switch-checked-track-color: "#FFB000"
+      switch-unchecked-button-color: "#A6ABB2"
+      switch-unchecked-track-color: "#3A4048"
+      state-icon-color: "#E4E1DA"
+      table-row-background-color: "#23282D"
+      table-row-alternative-background-color: "#1D2126"
+      data-table-background-color: "#23282D"
+      code-editor-background-color: "#181B1E"
+
+      # Adjusted High-Contrast Graph Colors for Dark Slate
+      success-color: "#33D17A"
+      warning-color: "#FFB000"
+      error-color: "#FF5247"
+      info-color: "#4DA3FF"
+      graph-color-1: "#FFB000"
+      graph-color-2: "#FF5A1F"
+      graph-color-3: "#33D17A"
+      graph-color-4: "#4DA3FF"
+      graph-color-5: "#C084FC"
+      graph-color-6: "#94A3B8"
