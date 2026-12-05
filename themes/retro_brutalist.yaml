@@ -106,8 +106,8 @@ Retro Brutalist:
       sidebar-background-color: "#DDD8C8"
       sidebar-text-color: "#141413"
       sidebar-icon-color: "#141413"
-      sidebar-selected-background-color: "#141413"
-      sidebar-selected-text-color: "#F4F2EC"
+      sidebar-selected-background-color: "#CCC6B4"
+      sidebar-selected-text-color: "#0047AB"
       sidebar-selected-icon-color: "#FF4F00"
 
       # Controls, Inputs & Switches
@@ -163,9 +163,9 @@ Retro Brutalist:
       sidebar-background-color: "#14171A"
       sidebar-text-color: "#E4E1DA"
       sidebar-icon-color: "#A6ABB2"
-      sidebar-selected-background-color: "#FFB000"
-      sidebar-selected-text-color: "#111316"
-      sidebar-selected-icon-color: "#111316"
+      sidebar-selected-background-color: "#2B3037"
+      sidebar-selected-text-color: "#FFB000"
+      sidebar-selected-icon-color: "#FFB000"
 
       # Controls, Inputs & Switches
       input-fill-color: "#181B1E"
